@@ -1,0 +1,442 @@
+{
+  "schema_version": "repo4_clean_seed_v1",
+  "generated_utc": "2026-12-20 01:53 UTC",
+  "source": "Repo2 backtest_trades_graded.csv (23/23 months, clean non-EMA13 only)",
+  "total_clean_trades": 293,
+  "overall": {
+    "X1_FIXED_2R": {
+      "trades": 293,
+      "wr_pct": 34.5,
+      "exp_r": 0.034,
+      "net_r": 10.0,
+      "pf": 1.05,
+      "max_dd_r": 22.0
+    },
+    "X2_DEFAULT": {
+      "trades": 293,
+      "wr_pct": 34.5,
+      "exp_r": 0.076,
+      "net_r": 22.39,
+      "pf": 1.12,
+      "max_dd_r": 19.92
+    },
+    "X4_ADAPTIVE": {
+      "trades": 293,
+      "wr_pct": 32.8,
+      "exp_r": 0.091,
+      "net_r": 26.58,
+      "pf": 1.14,
+      "max_dd_r": 20.55
+    }
+  },
+  "pairs": {
+    "ETH/USD": {
+      "tier": "BORDERLINE",
+      "recommended_exit_prior": "X4_ADAPTIVE",
+      "x1_fixed_2r": {
+        "trades": 84,
+        "wr_pct": 33.3,
+        "exp_r": 0.0,
+        "net_r": 0.0,
+        "pf": 1.0,
+        "max_dd_r": 12.0
+      },
+      "x2_default": {
+        "trades": 84,
+        "wr_pct": 33.3,
+        "exp_r": 0.01,
+        "net_r": 0.87,
+        "pf": 1.02,
+        "max_dd_r": 14.55
+      },
+      "x4_adaptive": {
+        "trades": 84,
+        "wr_pct": 34.5,
+        "exp_r": 0.097,
+        "net_r": 8.13,
+        "pf": 1.16,
+        "max_dd_r": 9.88
+      },
+      "strategies": {
+        "EMA55_RETEST": {
+          "X2_DEFAULT": {
+            "trades": 66,
+            "wr_pct": 34.8,
+            "exp_r": 0.079,
+            "net_r": 5.24,
+            "pf": 1.12,
+            "max_dd_r": 11.07
+          },
+          "X4_ADAPTIVE": {
+            "trades": 66,
+            "wr_pct": 34.8,
+            "exp_r": 0.162,
+            "net_r": 10.69,
+            "pf": 1.27,
+            "max_dd_r": 10.0
+          }
+        },
+        "SMC_OB_FVG": {
+          "X2_DEFAULT": {
+            "trades": 18,
+            "wr_pct": 27.8,
+            "exp_r": -0.243,
+            "net_r": -4.37,
+            "pf": 0.66,
+            "max_dd_r": 6.6
+          },
+          "X4_ADAPTIVE": {
+            "trades": 18,
+            "wr_pct": 33.3,
+            "exp_r": -0.142,
+            "net_r": -2.56,
+            "pf": 0.79,
+            "max_dd_r": 4.79
+          }
+        }
+      },
+      "avg_hold_hrs": 20.4,
+      "trail_note": "Fat-tail runner (+8.13R X4 vs +0.87R X2). Open-sky trailing captures tail moves; avoid SMC (-4.37R)."
+    },
+    "EUR/USD": {
+      "tier": "PASS",
+      "recommended_exit_prior": "X1_FIXED_2R",
+      "x1_fixed_2r": {
+        "trades": 34,
+        "wr_pct": 41.2,
+        "exp_r": 0.235,
+        "net_r": 8.0,
+        "pf": 1.4,
+        "max_dd_r": 6.0
+      },
+      "x2_default": {
+        "trades": 34,
+        "wr_pct": 41.2,
+        "exp_r": 0.164,
+        "net_r": 5.57,
+        "pf": 1.28,
+        "max_dd_r": 6.7
+      },
+      "x4_adaptive": {
+        "trades": 34,
+        "wr_pct": 38.2,
+        "exp_r": 0.143,
+        "net_r": 4.87,
+        "pf": 1.26,
+        "max_dd_r": 6.4
+      },
+      "strategies": {
+        "EMA55_RETEST": {
+          "X2_DEFAULT": {
+            "trades": 14,
+            "wr_pct": 42.9,
+            "exp_r": 0.206,
+            "net_r": 2.89,
+            "pf": 1.36,
+            "max_dd_r": 2.7
+          },
+          "X4_ADAPTIVE": {
+            "trades": 14,
+            "wr_pct": 35.7,
+            "exp_r": 0.085,
+            "net_r": 1.19,
+            "pf": 1.15,
+            "max_dd_r": 4.4
+          }
+        },
+        "SMC_OB_FVG": {
+          "X2_DEFAULT": {
+            "trades": 20,
+            "wr_pct": 40.0,
+            "exp_r": 0.134,
+            "net_r": 2.68,
+            "pf": 1.22,
+            "max_dd_r": 6.0
+          },
+          "X4_ADAPTIVE": {
+            "trades": 20,
+            "wr_pct": 40.0,
+            "exp_r": 0.184,
+            "net_r": 3.68,
+            "pf": 1.33,
+            "max_dd_r": 5.0
+          }
+        }
+      },
+      "avg_hold_hrs": 29.4,
+      "trail_note": "Cleanest 1:2R bank (+8.00R X1, +5.57R X2, 41.2% WR). Bank 50%+ decisively at 1:2R; runners often stall near Weekly Pivots."
+    },
+    "GBP/JPY": {
+      "tier": "PASS",
+      "recommended_exit_prior": "X4_ADAPTIVE",
+      "x1_fixed_2r": {
+        "trades": 49,
+        "wr_pct": 34.7,
+        "exp_r": 0.041,
+        "net_r": 2.0,
+        "pf": 1.06,
+        "max_dd_r": 9.0
+      },
+      "x2_default": {
+        "trades": 49,
+        "wr_pct": 34.7,
+        "exp_r": 0.163,
+        "net_r": 7.99,
+        "pf": 1.25,
+        "max_dd_r": 7.0
+      },
+      "x4_adaptive": {
+        "trades": 49,
+        "wr_pct": 32.7,
+        "exp_r": 0.177,
+        "net_r": 8.66,
+        "pf": 1.27,
+        "max_dd_r": 8.0
+      },
+      "strategies": {
+        "EMA55_RETEST": {
+          "X2_DEFAULT": {
+            "trades": 37,
+            "wr_pct": 40.5,
+            "exp_r": 0.394,
+            "net_r": 14.57,
+            "pf": 1.66,
+            "max_dd_r": 5.0
+          },
+          "X4_ADAPTIVE": {
+            "trades": 37,
+            "wr_pct": 37.8,
+            "exp_r": 0.412,
+            "net_r": 15.25,
+            "pf": 1.69,
+            "max_dd_r": 6.0
+          }
+        },
+        "SMC_OB_FVG": {
+          "X2_DEFAULT": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "exp_r": -0.549,
+            "net_r": -6.59,
+            "pf": 0.34,
+            "max_dd_r": 7.0
+          },
+          "X4_ADAPTIVE": {
+            "trades": 12,
+            "wr_pct": 16.7,
+            "exp_r": -0.549,
+            "net_r": -6.59,
+            "pf": 0.34,
+            "max_dd_r": 7.0
+          }
+        }
+      },
+      "avg_hold_hrs": 25.1,
+      "trail_note": "Strong EMA55 runner (+14.57R X2 / +15.25R X4 on EMA55). Allow Method B open-sky trail when 4H bias & calendar are clear; avoid SMC."
+    },
+    "GBP/USD": {
+      "tier": "DEFENSIVE",
+      "recommended_exit_prior": "X2_DEFAULT",
+      "x1_fixed_2r": {
+        "trades": 37,
+        "wr_pct": 24.3,
+        "exp_r": -0.27,
+        "net_r": -10.0,
+        "pf": 0.64,
+        "max_dd_r": 12.0
+      },
+      "x2_default": {
+        "trades": 37,
+        "wr_pct": 24.3,
+        "exp_r": -0.247,
+        "net_r": -9.13,
+        "pf": 0.67,
+        "max_dd_r": 11.73
+      },
+      "x4_adaptive": {
+        "trades": 37,
+        "wr_pct": 21.6,
+        "exp_r": -0.259,
+        "net_r": -9.6,
+        "pf": 0.66,
+        "max_dd_r": 12.88
+      },
+      "strategies": {
+        "EMA55_RETEST": {
+          "X2_DEFAULT": {
+            "trades": 24,
+            "wr_pct": 8.3,
+            "exp_r": -0.784,
+            "net_r": -18.82,
+            "pf": 0.14,
+            "max_dd_r": 18.82
+          },
+          "X4_ADAPTIVE": {
+            "trades": 24,
+            "wr_pct": 8.3,
+            "exp_r": -0.784,
+            "net_r": -18.82,
+            "pf": 0.14,
+            "max_dd_r": 18.82
+          }
+        },
+        "SMC_OB_FVG": {
+          "X2_DEFAULT": {
+            "trades": 13,
+            "wr_pct": 53.8,
+            "exp_r": 0.745,
+            "net_r": 9.69,
+            "pf": 2.61,
+            "max_dd_r": 2.0
+          },
+          "X4_ADAPTIVE": {
+            "trades": 13,
+            "wr_pct": 46.2,
+            "exp_r": 0.709,
+            "net_r": 9.22,
+            "pf": 2.54,
+            "max_dd_r": 2.0
+          }
+        }
+      },
+      "avg_hold_hrs": 19.5,
+      "trail_note": "Quarantine EMA55 (-18.82R, 8.3% WR). Only SMC_OB_FVG (+9.69R, 53.8% WR) carries positive edge; manage defensively."
+    },
+    "USD/JPY": {
+      "tier": "BORDERLINE",
+      "recommended_exit_prior": "X4_ADAPTIVE",
+      "x1_fixed_2r": {
+        "trades": 39,
+        "wr_pct": 30.8,
+        "exp_r": -0.077,
+        "net_r": -3.0,
+        "pf": 0.89,
+        "max_dd_r": 11.0
+      },
+      "x2_default": {
+        "trades": 39,
+        "wr_pct": 30.8,
+        "exp_r": 0.001,
+        "net_r": 0.02,
+        "pf": 1.0,
+        "max_dd_r": 11.33
+      },
+      "x4_adaptive": {
+        "trades": 39,
+        "wr_pct": 30.8,
+        "exp_r": 0.05,
+        "net_r": 1.94,
+        "pf": 1.07,
+        "max_dd_r": 10.33
+      },
+      "strategies": {
+        "EMA55_RETEST": {
+          "X2_DEFAULT": {
+            "trades": 29,
+            "wr_pct": 27.6,
+            "exp_r": -0.045,
+            "net_r": -1.29,
+            "pf": 0.94,
+            "max_dd_r": 10.41
+          },
+          "X4_ADAPTIVE": {
+            "trades": 29,
+            "wr_pct": 27.6,
+            "exp_r": 0.021,
+            "net_r": 0.62,
+            "pf": 1.03,
+            "max_dd_r": 9.41
+          }
+        },
+        "SMC_OB_FVG": {
+          "X2_DEFAULT": {
+            "trades": 10,
+            "wr_pct": 40.0,
+            "exp_r": 0.131,
+            "net_r": 1.31,
+            "pf": 1.22,
+            "max_dd_r": 3.0
+          },
+          "X4_ADAPTIVE": {
+            "trades": 10,
+            "wr_pct": 40.0,
+            "exp_r": 0.131,
+            "net_r": 1.31,
+            "pf": 1.22,
+            "max_dd_r": 3.0
+          }
+        }
+      },
+      "avg_hold_hrs": 21.0,
+      "trail_note": "Neutral baseline (+0.02R X2 / +1.94R X4). Respect +1.50R anti-choke floor strictly; never move to BE early."
+    },
+    "XAU/USD": {
+      "tier": "PASS",
+      "recommended_exit_prior": "X2_DEFAULT",
+      "x1_fixed_2r": {
+        "trades": 50,
+        "wr_pct": 42.0,
+        "exp_r": 0.26,
+        "net_r": 13.0,
+        "pf": 1.45,
+        "max_dd_r": 7.0
+      },
+      "x2_default": {
+        "trades": 50,
+        "wr_pct": 42.0,
+        "exp_r": 0.341,
+        "net_r": 17.07,
+        "pf": 1.59,
+        "max_dd_r": 8.04
+      },
+      "x4_adaptive": {
+        "trades": 50,
+        "wr_pct": 36.0,
+        "exp_r": 0.252,
+        "net_r": 12.58,
+        "pf": 1.47,
+        "max_dd_r": 7.6
+      },
+      "strategies": {
+        "EMA55_RETEST": {
+          "X2_DEFAULT": {
+            "trades": 26,
+            "wr_pct": 53.8,
+            "exp_r": 0.8,
+            "net_r": 20.8,
+            "pf": 2.73,
+            "max_dd_r": 3.0
+          },
+          "X4_ADAPTIVE": {
+            "trades": 26,
+            "wr_pct": 42.3,
+            "exp_r": 0.646,
+            "net_r": 16.81,
+            "pf": 2.68,
+            "max_dd_r": 2.12
+          }
+        },
+        "SMC_OB_FVG": {
+          "X2_DEFAULT": {
+            "trades": 24,
+            "wr_pct": 29.2,
+            "exp_r": -0.155,
+            "net_r": -3.73,
+            "pf": 0.78,
+            "max_dd_r": 10.52
+          },
+          "X4_ADAPTIVE": {
+            "trades": 24,
+            "wr_pct": 29.2,
+            "exp_r": -0.176,
+            "net_r": -4.23,
+            "pf": 0.75,
+            "max_dd_r": 10.52
+          }
+        }
+      },
+      "avg_hold_hrs": 28.2,
+      "trail_note": "Top edge (+17.07R on X2). Prefer Method A (50%@2R + structural trail) unless open-sky past S1/R1 with clear 48h calendar."
+    }
+  }
+}
