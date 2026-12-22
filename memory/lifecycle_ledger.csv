@@ -1,1 +1,2 @@
 trade_id,closed_utc,symbol,strategy,direction,lots,fill_price,ref_signal_price,entry_slippage_r,initial_sl,exit_price,hold_hrs,mae_r,mfe_r,giveback_r,realized_r,realized_pnl_usd,manual_override_delta_r,exit_reason,trail_mode_used,notes
+2026-12-22_GBPUSD_SELL_01,2026-12-22 14:52 UTC,GBP/USD,SMC_OB_FVG,SELL,0.32,1.27868,1.27821,-0.273,1.2804,1.2804,2.7,-0.703,0.0,1.0,-1.0,-55.04,0.0,TG_CLOSED,METHOD_A,
