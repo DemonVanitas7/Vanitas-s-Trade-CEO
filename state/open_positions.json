@@ -1,1 +1,23 @@
-[]
+[
+  {
+    "trade_id": "2026-12-22_GBPUSD_SELL_01",
+    "status": "OPEN",
+    "symbol": "GBP/USD",
+    "direction": "SELL",
+    "strategy": "SMC_OB_FVG",
+    "opened_utc": "2026-12-22T12:11:40Z",
+    "fill_price": 1.27868,
+    "ref_signal_price": 1.27821,
+    "initial_sl": 1.2804,
+    "current_sl": 1.2804,
+    "lots_initial": 0.32,
+    "lots_remaining": 0.32,
+    "risk_pct": 0.55,
+    "partial_banked": false,
+    "partials": [],
+    "partial_realized_pnl_usd": 0.0,
+    "initial_capital": 10000.0,
+    "day_start_equity": 10000.0,
+    "closed_pnl_today_usd": 0.0
+  }
+]

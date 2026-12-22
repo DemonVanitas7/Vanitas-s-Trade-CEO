@@ -1,0 +1,1 @@
+trade_id,closed_utc,symbol,strategy,direction,lots,fill_price,ref_signal_price,entry_slippage_r,initial_sl,exit_price,hold_hrs,mae_r,mfe_r,giveback_r,realized_r,realized_pnl_usd,manual_override_delta_r,exit_reason,trail_mode_used,notes
