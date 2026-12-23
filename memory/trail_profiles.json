@@ -1,12 +1,12 @@
 {
-  "updated_utc": "2026-12-22 14:52 UTC",
-  "live_trades_logged": 1,
+  "updated_utc": "2026-12-23 15:16 UTC",
+  "live_trades_logged": 2,
   "pairs": {
     "GBP/USD": {
-      "live_trades": 1,
-      "recency_weighted_exp_r": -1.0,
-      "avg_mfe_r": 0.0,
-      "avg_giveback_r": 1.0,
+      "live_trades": 2,
+      "recency_weighted_exp_r": 1.229,
+      "avg_mfe_r": 1.0,
+      "avg_giveback_r": 0.51,
       "soft_trail_lean": "METHOD_A_DEFAULT"
     }
   }
