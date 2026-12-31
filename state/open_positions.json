@@ -1,1 +1,44 @@
-[]
+[
+  {
+    "trade_id": "2026-12-31_GBPJPY_SELL_01",
+    "status": "OPEN",
+    "symbol": "GBP/JPY",
+    "direction": "SELL",
+    "strategy": "EMA55_RETEST",
+    "opened_utc": "2026-12-31T13:59:30Z",
+    "fill_price": 206.588,
+    "ref_signal_price": 206.644,
+    "initial_sl": 206.861,
+    "current_sl": 206.861,
+    "lots_initial": 0.17,
+    "lots_remaining": 0.17,
+    "risk_pct": 0.31,
+    "partial_banked": false,
+    "partials": [],
+    "partial_realized_pnl_usd": 0.0,
+    "initial_capital": 10000.0,
+    "day_start_equity": 10010.88,
+    "closed_pnl_today_usd": 0.0
+  },
+  {
+    "trade_id": "2026-12-31_XAUUSD_SELL_02",
+    "status": "OPEN",
+    "symbol": "XAU/USD",
+    "direction": "SELL",
+    "strategy": "EMA55_RETEST",
+    "opened_utc": "2026-12-31T13:59:30Z",
+    "fill_price": 3564.44,
+    "ref_signal_price": 3558.57,
+    "initial_sl": 3584.998,
+    "current_sl": 3584.998,
+    "lots_initial": 0.01,
+    "lots_remaining": 0.01,
+    "risk_pct": 0.21,
+    "partial_banked": false,
+    "partials": [],
+    "partial_realized_pnl_usd": 0.0,
+    "initial_capital": 10000.0,
+    "day_start_equity": 10010.88,
+    "closed_pnl_today_usd": 0.0
+  }
+]
